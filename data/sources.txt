@@ -1,4 +1,5 @@
 hesta_country=https://www.pxweb.bfs.admin.ch/sq/96e59aff-0c01-4ab0-ba1a-2e9d4ad9d000
 hesta_supply=https://www.pxweb.bfs.admin.ch/sq/4cc30ac1-c699-454b-b500-781c0cf57a2d
 weather=https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/luz/ogd-smn_luz_m.csv
+money=https://data.snb.ch/en/topics/ziredev/cube/devkua?dimSel=D1(EUR1,GBP1,DKK100,NOK100,CZK100,HUF100,PLN100,RUB1,SEK100,TRY100,XDR1)
 

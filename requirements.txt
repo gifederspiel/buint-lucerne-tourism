@@ -3,3 +3,7 @@ numpy
 plotly
 kaleido
 requests
+scipy
+scikit-learn
+statsmodels
+nbformat
