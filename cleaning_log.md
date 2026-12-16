@@ -6,7 +6,8 @@ One row per decision. `rows` = number of rows affected.
 
 | Date | Dataset | Issue | Rows | Action | Reason |
 |---|---|---|---|---|---|
-| | | | | | |
+| 2026-12-16 | merged (Q2) | COVID years 2020–2021 | 24 | Kept in the data and in the descriptive statistics; excluded from the Q2 regression fit, the hold-out tests and the forecast | Lockdowns break the seasonal pattern, and a trend must be present in the training data (SW06). Note: dropping whole years also drops Jan–Feb 2020, which were still pre-COVID |
+| 2026-12-16 | merged (Q2) | 2022 is a recovery year | 12 | Kept in the fit with its own dummy `Transition_2022`; 2023+ get `Stabilized_Post_COVID` | 2022 occupancy (59.4 %) is still ~10 pp below 2023–25, so it would bias the post-COVID level |
 
 ## Raw file provenance
 | File in `data/raw/` | Source | Cube | Exported | Original filename |
