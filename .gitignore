@@ -222,3 +222,6 @@ __marimo__/
 # Local tooling (not part of the project)
 CLAUDE.md
 .claude/
+
+# Lecture slides (course material, not ours to share)
+docs/slides/
