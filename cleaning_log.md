@@ -60,7 +60,10 @@ Other scope facts worth one line each in Section 3:
 - The official series starts 2005; our window starts 2013 by group choice.
 
 ## Open group decisions
-- Dataset owners — still TBD (one per dataset: `hesta_supply`, `hesta_country`, `weather`, `fx`).
+- ~~Dataset owners~~ decided 2026-12-16: `hesta_country` (D1) Dominik, `hesta_supply` (D2) Yanic, `weather` (D3) Gian, `fx` (D4) Joel.
 - Comparison communes besides `Luzern` for `hesta_supply`.
-- Time window end: latest month available in *all four* datasets.
+- ~~Time window end~~ decided: analyses use complete years 2013–2025. The merged file reaches 2026-09 (HESTA),
+  2026-10 (weather), FX ends 2025.
+- Stage 3 merge was done in Excel / Power Query (no ETL code in the repo). The merged file comes from newer downloads
+  than `data/raw/` (it contains HESTA 2026-09, raw ends 2026-08); the 164 overlapping months match the raw export exactly.
 - Threshold for grouping sparse countries into `Other` (`hesta_country`).
